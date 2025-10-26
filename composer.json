@@ -1,0 +1,42 @@
+{
+    "name": "a-lehdet/laravel-newrelic",
+    "description": "New Relic integration for Laravel",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Kari Laari",
+            "email": "kari@karin-atk.fi"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/container": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "mockery/mockery": "^1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "ALehdet\\LaravelNewRelic\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ALehdet\\LaravelNewRelic\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ALehdet\\LaravelNewRelic\\Providers\\NewRelicServiceProvider"
+            ]
+        }
+    }
+}
